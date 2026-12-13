@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Build outputs
+build/
+dist/
+*.zip
+*.whl
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.o
+*.out
+
+# Crash dumps (never commit real dumps)
+core
+core.*
+*.dmp
+*.mdmp
+windows-dumps/

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crashdump-mcp"
+version = "0.2.0"
+description = "MCP server that lets AI agents triage Linux core dumps (GDB) and Windows minidumps (cdb)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+dependencies = ["mcp>=1.2"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+crashdump-mcp = "crashdump_mcp.server:main"
+crashdump-triage = "crashdump_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+crashdump_mcp = ["gdb_collect.py"]
